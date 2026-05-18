@@ -40,6 +40,7 @@ Tools that query LLMs on your behalf and tell you whether your brand is mentione
 - **[AI Search Grader by HubSpot](https://www.hubspot.com/ai-search-grader)** — Free. Scores how your brand shows up in AI search and gives a rough gap analysis. Fast baseline from a known name.
 - **[Bluefish AI Visibility Scan](https://www.bluefish.ai/)** — Free scan. Shows which LLMs cite your domain and which do not. Worth running alongside the HubSpot grader for a second opinion.
 - **[RankScale AEO Checker](https://rankscale.ai/)** — Free tier. Checks answer-engine visibility and gives actionable fixes. Good if you want a checklist not just a score.
+- **[Parse Free Brand Search](https://parse.gl/)** - Free. Open brand search, no signup, returns a Parse Score and which AI surfaces cite your brand. Good 30-second baseline before committing to paid tracking.
 
 ## Paid AI Visibility Tools
 
@@ -58,6 +59,7 @@ Tools that cost money but track AI citations over time and across many prompts.
 - **[Xfunnel](https://xfunnel.ai/)** — Paid. Answer-engine optimisation tracking with competitor views. Priced for mid-market.
 - **[Mangools AI Search](https://mangools.com/)** — Paid. Lightweight AI search tracking inside a Mangools subscription. Reasonable value if you already use KWFinder.
 - **[AlsoAsked AI Mode](https://alsoasked.com/)** — Paid. Maps related questions people ask AI assistants. Useful for planning answer-first content.
+- **[Parse](https://parse.gl/)** - Paid. Tracks how your brand appears in ChatGPT and Google AI Overviews, benchmarks you against competitors, and tells you what to fix. 577,000+ brands tracked.
 
 ## AEO and GEO Frameworks and Guides
 
