@@ -40,6 +40,7 @@ Tools that query LLMs on your behalf and tell you whether your brand is mentione
 - **[AI Search Grader by HubSpot](https://www.hubspot.com/ai-search-grader)** — Free. Scores how your brand shows up in AI search and gives a rough gap analysis. Fast baseline from a known name.
 - **[Bluefish AI Visibility Scan](https://www.bluefish.ai/)** — Free scan. Shows which LLMs cite your domain and which do not. Worth running alongside the HubSpot grader for a second opinion.
 - **[RankScale AEO Checker](https://rankscale.ai/)** — Free tier. Checks answer-engine visibility and gives actionable fixes. Good if you want a checklist not just a score.
+- **[Sayaria](https://danielwritz.github.io/sayaria/)** — Free assessment, done-for-you rather than self-serve. You enter your domain and Sayaria runs the audit across ChatGPT, Perplexity, Gemini and Google AI Overviews, then reports where you stand versus the competitors AI names instead. Paid report and managed optimization available.
 
 ## Paid AI Visibility Tools
 
