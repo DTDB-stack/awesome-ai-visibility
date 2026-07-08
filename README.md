@@ -72,6 +72,7 @@ Written guides that explain the playbook behind answer-engine optimisation (AEO)
 - **[SparkToro AI Search Report](https://sparktoro.com/blog/tag/ai-search/)** — Free. Rand Fishkin's running commentary on how AI search is shifting referral patterns. Sharp and honest.
 - **[Backlinko AI Overviews Study](https://backlinko.com/)** — Free. Quantitative look at what gets cited in Google AI Overviews. Benchmarks to compare your pages against.
 - **[SEO for AI Workbook](https://britdesign.gumroad.com/l/aeo-workbook)** — Paid ($15). Step-by-step AEO workbook aimed at UK and US small businesses. Written by the maintainers of this list.
+- **[SaaS AI Search Evidence Checklist](https://app.sfdj.net/resources/saas-ai-search-evidence-checklist)** — Free. Checklist for reviewing pricing, proof, docs, comparison pages, schema, and `llms.txt` before an AI-search project. Useful when a SaaS team needs to see whether public evidence exists before writing more content or paying for tracking.
 - **[Animalz GEO Playbook](https://www.animalz.co/blog/)** — Free. Long-form content agency perspective on GEO. Strong on editorial craft as a ranking factor.
 - **[Kevin Indig Growth Memos](https://www.kevin-indig.com/)** — Free. Regular essays on AI search strategy. Heavier on data than most marketing blogs.
 
