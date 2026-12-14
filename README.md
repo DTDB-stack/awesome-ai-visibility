@@ -67,6 +67,7 @@ Written guides that explain the playbook behind answer-engine optimisation (AEO)
 - **[Search Engine Land GEO Guide](https://searchengineland.com/guide/what-is-generative-engine-optimization-geo)** — Free. Plain-English primer on GEO for marketers. Good starter if the academic paper is heavy going.
 - **[Search Engine Journal AEO Guide](https://www.searchenginejournal.com/answer-engine-optimization/)** — Free. Practical AEO checklist aimed at in-house SEOs. Useful as an onboarding doc for a new hire.
 - **[Ahrefs Guide to LLM SEO](https://ahrefs.com/blog/llm-seo/)** — Free. Covers how LLMs pick sources and what to change on your site. Clear and actionable.
+- **[InstantSite GEO Guide for Small Business Websites](https://tryinstantsite.com/guides/generative-engine-optimization-small-business.html)** — Free. Explains how small-business sites can make their pages easier for AI search systems to understand, cite, and recommend. Includes practical checks for answer-first content, structured data, and llms.txt.
 - **[Moz AI Search Hub](https://moz.com/learn/seo/ai-search)** — Free. Moz's collected explainers on AI search. Handy single landing page to bookmark.
 - **[Semrush GEO Study](https://www.semrush.com/blog/generative-engine-optimization/)** — Free. Data-backed breakdown of what pushes citations up. Worth reading for the graphs alone.
 - **[SparkToro AI Search Report](https://sparktoro.com/blog/tag/ai-search/)** — Free. Rand Fishkin's running commentary on how AI search is shifting referral patterns. Sharp and honest.
