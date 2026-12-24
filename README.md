@@ -45,6 +45,7 @@ Tools that query LLMs on your behalf and tell you whether your brand is mentione
 
 Tools that cost money but track AI citations over time and across many prompts.
 
+- **[Am I the Answer](https://amitheanswer.com)** — Freemium. Puts a local business’s customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude, and records every answer word for word. Useful for clinics, trades and restaurants that want to see which competitors AI recommends instead.
 - **[Semrush AI Toolkit](https://www.semrush.com/features/ai-toolkit/)** — Paid. Bolted onto Semrush subscriptions. Tracks brand citations across ChatGPT, Perplexity, and Google AI Overviews. Worth it if you already pay Semrush.
 - **[Ahrefs Brand Radar](https://ahrefs.com/brand-radar)** — Paid. Monitors brand mentions across AI answers and traditional SERPs in one view. Strong option if Ahrefs is already your stack.
 - **[Profound](https://www.tryprofound.com/)** — Paid. Enterprise-grade answer-engine tracking with share-of-voice reports. Overkill for a solo, right-sized for an in-house marketing team.
